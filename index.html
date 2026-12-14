@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en-BD">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EzRent premium car rental in Bangladesh.">
+  <title>EzRent - Premium Car Rental</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="EzRent home">
+        <img class="brand-icon" src="images/ezrent-mark.svg" alt="">
+        <span>Ez<span>Rent</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Us</a>
+        <a class="nav-link" href="#fleet">Cars</a>
+        <a class="nav-link" href="#locations">Locations</a>
+        <a class="nav-link" href="#why-us">Why Us</a>
+        <a class="nav-link" href="#testimonials">Testimonials</a>
+        <a class="nav-link" href="#process">Process</a>
+        <a class="nav-link" href="#blog">Blog</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a class="button nav-book" href="#booking">Book Now <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="main-layout" id="home">
+      <div class="left-column">
+        <section class="hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Drive the extraordinary</p>
+            <h1>Rent the Perfect Car <em>for Your Next Journey</em></h1>
+            <p class="hero-subtitle">Affordable, reliable, and fast bookings.</p>
+
+            <div class="category-pills" aria-label="Vehicle categories">
+              <button class="category-pill active" type="button" data-category="economy">
+                <span class="pill-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m5 19 2-6a3 3 0 0 1 3-2h12a3 3 0 0 1 3 2l2 6v6h-3v-3H8v3H5v-6Z"/><path d="m8 18 2-5h12l2 5M5 19h22"/><circle cx="10" cy="21" r="1"/><circle cx="22" cy="21" r="1"/></svg></span>
+                <span><strong>Economy</strong><small>Easy city trips</small></span>
+              </button>
+              <button class="category-pill" type="button" data-category="luxury">
+                <span class="pill-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m16 4 3.2 7.1 7.8.8-5.8 5.3 1.6 7.7-6.8-3.9-6.8 3.9 1.6-7.7L9 11.9l7.8-.8L16 4Z"/><path d="M12 28h8"/></svg></span>
+                <span><strong>Luxury</strong><small>Premium comfort</small></span>
+              </button>
+              <button class="category-pill" type="button" data-category="suvs">
+                <span class="pill-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m4 19 2-7a3 3 0 0 1 3-2h13a3 3 0 0 1 3 2l3 7v6h-4v-3H8v3H4v-6Z"/><path d="m7 18 2-6h13l3 6M4 19h24"/><circle cx="10" cy="21" r="1"/><circle cx="23" cy="21" r="1"/></svg></span>
+                <span><strong>SUVs</strong><small>Room for everyone</small></span>
+              </button>
+            </div>
+
+            <form class="booking-form" id="bookingForm" novalidate>
+              <div class="booking-field">
+                <label for="selectCar">Select Car</label>
+                <select id="selectCar" required>
+                  <option value="">Choose a vehicle</option>
+                  <option>Toyota Corolla</option>
+                  <option>Ford Explorer</option>
+                  <option>Mercedes-Benz E-Class</option>
+                  <option>Honda Odyssey</option>
+                </select>
+              </div>
+              <div class="booking-field">
+                <label for="pickupLocation">Pickup Location</label>
+                <select id="pickupLocation" name="pickupLocation" required>
+                  <option value="">Choose Bangladesh location</option>
+                  <optgroup label="Dhaka">
+                    <option>Dhaka - Gulshan</option>
+                    <option>Dhaka - Banani</option>
+                    <option>Dhaka - Uttara</option>
+                    <option>Dhaka - Hazrat Shahjalal International Airport</option>
+                  </optgroup>
+                  <optgroup label="Other cities">
+                    <option>Chattogram</option>
+                    <option>Sylhet</option>
+                    <option>Cox's Bazar</option>
+                    <option>Khulna</option>
+                    <option>Rajshahi</option>
+                    <option>Barishal</option>
+                    <option>Mymensingh</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="booking-field">
+                <label for="startDate">Start Date</label>
+                <input id="startDate" type="date" required>
+              </div>
+              <div class="booking-field">
+                <label for="endDate">End Date</label>
+                <input id="endDate" type="date" required>
+              </div>
+              <button class="search-button" type="submit">Search <span>→</span></button>
+              <p class="form-message" id="bookingMessage" role="status"></p>
+            </form>
+          </div>
+
+          <div class="hero-gallery reveal" id="booking">
+            <div class="hero-gallery-top">
+              <article><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Luxury car on a mountain road"><span><small>01 / SCENIC DRIVE</small>Mountain routes</span></article>
+              <article><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=700&q=85" alt="Front-facing premium BMW"><span><small>02 / CITY STYLE</small>Premium BMW</span></article>
+              <article><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85" alt="Sports car in a scenic landscape"><span><small>03 / PERFORMANCE</small>Open-road sport</span></article>
+            </div>
+            <div class="featured-car">
+              <span class="featured-label"><small>EZRENT SIGNATURE</small><strong>Silver Series</strong></span>
+              <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1100&q=88" alt="Featured silver luxury sports car">
+              <div class="featured-spec"><span>Top speed</span><strong>250 km/h</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="locations-section" id="locations">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">Popular destinations</p><h2>Pick Up Across Bangladesh</h2></div>
+            <p>Convenient car rental locations in the country's busiest cities.</p>
+          </div>
+          <div class="location-grid reveal">
+            <article><img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=700&q=85" alt="Dhaka city"><div><span>01</span><strong>Dhaka</strong><small>Gulshan · Airport · Uttara</small></div></article>
+            <article><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Cox's Bazar road"><div><span>02</span><strong>Cox's Bazar</strong><small>Beach · Airport · Central</small></div></article>
+            <article><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=85" alt="Sylhet scenic route"><div><span>03</span><strong>Sylhet</strong><small>Ambarkhana · Airport · Zindabazar</small></div></article>
+          </div>
+        </section>
+
+        <section class="about-section" id="about">
+          <div class="about-grid">
+            <div class="about-visual reveal">
+              <div class="about-main"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=85" alt="Luxury car for a city journey"></div>
+              <div class="about-small"><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=500&q=85" alt="Vintage automobile"></div>
+              <div class="experience-award"><strong>20</strong><span>YEARS OF<br>EXPERIENCE</span></div>
+            </div>
+            <div class="about-copy reveal">
+              <p class="eyebrow">About Us</p>
+              <h2>Driving Your Journey with <em>Reliability and Care.</em></h2>
+              <p>EzRent provides dependable vehicles and thoughtful service across Bangladesh, making every drive from Dhaka to the coast simple and memorable.</p>
+              <ul class="benefits">
+                <li><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><div><strong>Reliable, Well-Maintained Fleet.</strong><small>Every vehicle is inspected before each journey.</small></div></li>
+                <li><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4ZM17 19a5 5 0 0 1-5 3"/></svg></span><div><strong>24/7 Customer Support.</strong><small>Friendly help whenever you need it.</small></div></li>
+                <li><span aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><div><strong>Affordable and Transparent Pricing.</strong><small>Clear rates with no hidden surprises.</small></div></li>
+              </ul>
+              <a class="button primary-button" href="#fleet">Learn More <span>→</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+          <div class="testimonial-heading reveal">
+            <p class="eyebrow">Customer stories</p>
+            <h2>Real Stories,<br><em>Real Journeys</em></h2>
+          </div>
+          <article class="testimonial-card reveal">
+            <span class="quote-mark">“</span>
+            <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>
+            </div>
+            <p>EzRent made our Cox's Bazar trip effortless. The car was spotless, pickup was fast, and the support team was always available.</p>
+            <div class="customer">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=85" alt="Portrait of Nusrat Jahan">
+              <div><strong>Nusrat Jahan</strong><span>Dhaka, Bangladesh</span></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="why-section" id="why-us">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">The EzRent standard</p><h2>Why Choose EzRent</h2></div>
+          </div>
+          <div class="why-grid">
+            <article class="reveal"><span aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m4 20 2-7a3 3 0 0 1 3-2h14a3 3 0 0 1 3 2l2 7v5h-4v-3H8v3H4v-5Z"/><path d="m7 19 2-6h14l2 6M4 20h24"/><circle cx="10" cy="22" r="1"/><circle cx="22" cy="22" r="1"/></svg></span><h3>Premium Fleet</h3><p>Clean, carefully selected vehicles for every occasion.</p></article>
+            <article class="reveal"><span aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="17" rx="3"/><path d="M4 13h24M9 19h6M22 18v5M19.5 20.5h5"/></svg></span><h3>Fair Daily Rates</h3><p>Transparent Bangladeshi taka pricing with no surprises.</p></article>
+            <article class="reveal"><span aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="7" y="5" width="18" height="23" rx="3"/><path d="M12 5.5V4h8v1.5M11 13h10M11 18h10M11 23h6"/></svg></span><h3>Simple Booking</h3><p>Search, compare, and reserve in a few clear steps.</p></article>
+            <article class="reveal"><span aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 17v-2a10 10 0 0 1 20 0v2"/><path d="M6 17h4v8H8a2 2 0 0 1-2-2v-6Zm20 0h-4v8h2a2 2 0 0 0 2-2v-6ZM22 25a7 7 0 0 1-7 4"/></svg></span><h3>24/7 Support</h3><p>Real assistance from booking to journey completion.</p></article>
+          </div>
+        </section>
+
+        <section class="blog-section" id="blog">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">EzRent journal</p><h2>Drive Into Knowledge</h2></div>
+            <a class="text-link" href="#blog">View journal →</a>
+          </div>
+          <div class="blog-grid">
+            <article class="reveal"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=85" alt="Bangladesh road trip"><div><small>Road trips</small><h3>Best Cars for a Dhaka Road Trip</h3><p>Choose comfort, space, and reliability for every long drive.</p></div></article>
+            <article class="reveal"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Travel destination"><div><small>Destinations</small><h3>Beautiful Places to Visit in Bangladesh</h3><p>Discover inspiring routes from Sylhet to the Sundarbans.</p></div></article>
+          </div>
+        </section>
+
+        <section class="faq-section" id="faq">
+          <div class="section-heading reveal"><div><p class="eyebrow">Need to know</p><h2>Frequently Asked Questions</h2></div></div>
+          <div class="faq-list reveal">
+            <details open><summary>What documents do I need to rent a car?</summary><p>A valid driving licence, national ID or passport, and the booking confirmation are required.</p></details>
+            <details><summary>Can I book for one-way travel?</summary><p>One-way and return pickups are available for selected vehicles and locations.</p></details>
+            <details><summary>Is insurance included?</summary><p>Standard insurance is included; optional coverage may be added during booking.</p></details>
+          </div>
+        </section>
+
+        <section class="newsletter-section">
+          <div class="reveal">
+            <p class="eyebrow">Stay on the road</p>
+            <h2>Get Travel Ideas &amp; Offers</h2>
+          </div>
+          <form class="newsletter-form reveal" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="Email address" aria-label="Email address" required>
+            <button class="button primary-button" type="submit">Subscribe</button>
+            <p id="newsletterMessage" role="status"></p>
+          </form>
+        </section>
+      </div>
+
+      <aside class="fleet-column" id="fleet">
+        <div class="fleet-heading reveal">
+          <p class="eyebrow">Our collection</p>
+          <h2>Explore Our Fleet</h2>
+          <p>Explore our well-maintained fleet for every journey.</p>
+        </div>
+        <div class="fleet-filters" aria-label="Filter fleet">
+          <button class="fleet-filter active" type="button" data-filter="all">All</button>
+          <button class="fleet-filter" type="button" data-filter="economy">Economy</button>
+          <button class="fleet-filter" type="button" data-filter="luxury">Luxury</button>
+          <button class="fleet-filter" type="button" data-filter="suvs">SUVs</button>
+        </div>
+
+        <div class="fleet-list">
+          <article class="vehicle-card reveal" data-category="economy">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1629897048514-3dd7414fe72a?auto=format&fit=crop&w=600&q=85" alt="Toyota Corolla"><span>Popular</span></div>
+            <div class="vehicle-info">
+              <div class="vehicle-title"><div><h3>Toyota Corolla</h3><small>2023 Model</small></div><strong class="vehicle-rating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>4.8</strong></div>
+              <div class="vehicle-specs"><span>5 seats</span><span>Automatic</span><span>Petrol</span></div>
+              <div class="vehicle-bottom"><p><strong>৳7,500</strong><small>/ day</small></p><button type="button" class="details-button" data-detail="Toyota Corolla">More Details</button><button type="button" class="book-button" data-book="Toyota Corolla">Book Now</button></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card featured-card reveal" data-category="suvs">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=85" alt="Ford Explorer SUV"><span>Premium</span></div>
+            <div class="vehicle-info">
+              <div class="vehicle-title"><div><h3>Ford Explorer</h3><small>2023 Model</small></div><strong class="vehicle-rating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>4.9</strong></div>
+              <div class="vehicle-specs"><span>7 seats</span><span>Automatic</span><span>Petrol</span></div>
+              <div class="vehicle-bottom"><p><strong>৳18,500</strong><small>/ day</small></p><button type="button" class="details-button" data-detail="Ford Explorer">More Details</button><button type="button" class="book-button" data-book="Ford Explorer">Book Now</button></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card reveal" data-category="luxury">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=85" alt="Mercedes-Benz E-Class"><span>Luxury</span></div>
+            <div class="vehicle-info">
+              <div class="vehicle-title"><div><h3>Mercedes-Benz E-Class</h3><small>2024 Model</small></div><strong class="vehicle-rating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>5.0</strong></div>
+              <div class="vehicle-specs"><span>5 seats</span><span>Automatic</span><span>Hybrid</span></div>
+              <div class="vehicle-bottom"><p><strong>৳16,500</strong><small>/ day</small></p><button type="button" class="details-button" data-detail="Mercedes-Benz E-Class">More Details</button><button type="button" class="book-button" data-book="Mercedes-Benz E-Class">Book Now</button></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card reveal" data-category="suvs">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=85" alt="Honda Odyssey"><span>Family</span></div>
+            <div class="vehicle-info">
+              <div class="vehicle-title"><div><h3>Honda Odyssey</h3><small>2023 Model</small></div><strong class="vehicle-rating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9L12 2.8Z"/></svg>4.7</strong></div>
+              <div class="vehicle-specs"><span>8 seats</span><span>Automatic</span><span>Petrol</span></div>
+              <div class="vehicle-bottom"><p><strong>৳14,000</strong><small>/ day</small></p><button type="button" class="details-button" data-detail="Honda Odyssey">More Details</button><button type="button" class="book-button" data-book="Honda Odyssey">Book Now</button></div>
+            </div>
+          </article>
+        </div>
+
+        <section class="process-section" id="process">
+          <div class="process-heading reveal"><p>Simple and fast</p><h2>Our Easy Rental Process</h2></div>
+          <div class="process-grid reveal">
+            <article><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m4 20 2-7a3 3 0 0 1 3-2h14a3 3 0 0 1 3 2l2 7v5h-4v-3H8v3H4v-5Z"/><path d="m7 19 2-6h14l2 6M4 20h24"/><circle cx="10" cy="22" r="1"/><circle cx="22" cy="22" r="1"/></svg></span><small>01</small><h3>Choose Your Car</h3><p>Browse the perfect vehicle.</p></article>
+            <article><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="7" y="5" width="18" height="23" rx="3"/><path d="M12 5.5V4h8v1.5m-8 9 3 3 6-7"/></svg></span><small>02</small><h3>Book Instantly</h3><p>Reserve your travel dates.</p></article>
+            <article><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M25 13c0 7-9 15-9 15S7 20 7 13a9 9 0 1 1 18 0Z"/><circle cx="16" cy="13" r="3"/></svg></span><small>03</small><h3>Pick Up</h3><p>Collect a ready vehicle.</p></article>
+            <article><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3"/><path d="m8 8 6 6m10-6-6 6m-2 5v6"/></svg></span><small>04</small><h3>Drive &amp; Enjoy</h3><p>Make the journey yours.</p></article>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><img class="brand-icon" src="images/ezrent-mark.svg" alt=""><span>Ez<span>Rent</span></span></a>
+      <p>Premium car rentals across Bangladesh.</p>
+      <p>+880 1700-000-000 · hello@ezrent.com.bd</p>
+      <p>© <span id="year"></span> EzRent</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="vehicleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close" data-close-modal>×</button>
+      <p class="eyebrow">EzRent vehicle</p>
+      <h2 id="modalTitle">Vehicle Details</h2>
+      <p id="modalDescription">A professionally maintained vehicle ready for your next journey.</p>
+      <div class="modal-actions"><button class="button outline-button" type="button" data-close-modal>Close</button><button class="button primary-button" type="button" id="modalBook">Book This Car</button></div>
+    </div>
+  </div>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
